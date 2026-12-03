@@ -1,7 +1,9 @@
-@import "base";
+@use "sass:meta";
+@use "base";
+
 @media (prefers-color-scheme: light) {
-  @import "light";
+  @include meta.load-css("light");
 }
 @media (prefers-color-scheme: dark) {
-  @import "dark";
+  @include meta.load-css("dark");
 }

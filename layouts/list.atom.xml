@@ -3,8 +3,8 @@
   <title>{{ .Site.Title }}</title>
   <link href="{{ .Permalink }}" />{{ with .OutputFormats.Get "Atom" }}
   {{ printf "<link href=%q rel=\"self\" type=%q />" .Permalink .MediaType | safeHTML }}{{ end }}
-  <generator>Hugo -- gohugo.io</generator>{{ if not .Date.IsZero }}
-  <updated>{{ now.Format "2006-01-02T15:04:05-07:00" | safeHTML }}</updated>{{ end }}
+  <generator>Hugo -- gohugo.io</generator>{{ if not .Lastmod.IsZero }}
+  <updated>{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" | safeHTML }}</updated>{{ end }}
   <id>{{ .Permalink }}</id>
   {{ range where .Site.RegularPages "Section" "posts" }}
   <entry>

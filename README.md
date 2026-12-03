@@ -1,5 +1,4 @@
-```
-brew install hugo
-hugo server
-hugo
+```sh
+hugo server --renderToMemory
+hugo build --cleanDestinationDir
 ```

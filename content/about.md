@@ -1,6 +1,7 @@
 +++
 title = 'about'
 layout = 'page'
+url = '/about.html'
 +++
 
 <img src='/imgs/head.jpg' style='width:200px;'/>
