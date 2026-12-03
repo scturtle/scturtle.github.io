@@ -43,7 +43,7 @@ $main-max-width:    700px !default;
 body { background-color: var(--background-color);  margin: 0 auto;  padding: 0;  font-family: $base-font-family;  font-size: $base-font-size;  color: var(--text-color);  text-align: left;  line-height: $base-line-height !important; }
 body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
 h1, h2, h3, h4, h5, h6 { font-size: $base-font-size;  margin: 0px;  margin-top: 22px;  font-weight: bold; }
-a { text-decoration: underline;  color: var(--link-color); }
+a { text-decoration: underline;  text-decoration-thickness: 1.5px;  color: var(--link-color); }
 a:hover { color: var(--background-color); background-color: var(--base-color); }
 
 /**
@@ -51,7 +51,7 @@ a:hover { color: var(--background-color); background-color: var(--base-color); }
  */
 main { width: $main-width;  max-width: $main-max-width;  margin-right: auto;  margin-left: auto; }
 p { word-wrap: break-word;  word-break: break-word; margin-bottom: 15px; }
-footer { border-top: var(--border);  margin: 20px auto 15px;  padding-top: 10px;  text-align: right; }
+footer { border-top: solid 1.5px var(--border-color);  margin: 20px auto 15px;  padding-top: 10px;  text-align: right; }
 header { margin-top: 25px;  margin-bottom: 10px; }
 
 /**
@@ -69,7 +69,7 @@ ul { list-style: none; list-style-type: none; padding-left: 0; }
 /**
  * Header/Navigation
  */
-.menu { border-bottom: var(--border);  margin-bottom: 25px; }
+.menu { border-bottom: solid 2px var(--border-color);  margin-bottom: 25px; }
 .menu a { text-decoration: none; }
 .menu h1 { margin: 10px 0; display: inline-block; }
 .menu ul { margin: 10px 0; position: static; float: right; }
